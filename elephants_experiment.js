@@ -36,7 +36,7 @@ const CONDITIONS = ['control', 'missing_early', 'missing_late'];
 
 // Paste your DataPipe experiment ID here once you have one.
 // Leave it empty while testing: the data then downloads as a CSV at the end.
-const DATAPIPE_ID = '';
+const DATAPIPE_ID = 'ul9mTdvDE4jR';
 
 // ----- The 12 objects: animal emoji -----
 // Animals that look clearly different from each other.
