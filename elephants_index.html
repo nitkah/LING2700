@@ -1,0 +1,30 @@
+<!--Port Link: http://127.0.0.1:5500/-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!--Makes it suitable for phone format-->
+    <title>Elephants' Experiment!</title>
+    <script src="https://unpkg.com/jspsych@8.3.0"></script>
+    <script src="https://unpkg.com/@jspsych/plugin-html-button-response@2"></script> <!--Button Plugin-->
+    <script src="https://unpkg.com/@jspsych/extension-pipe@0.2.0"></script> <!--DataPipe - saves data to OSF-->
+    <link rel="stylesheet" href="https://unpkg.com/jspsych@8.3.0/css/jspsych.css">
+    <style>
+      .frame { font-size: 30px; margin: 10px 0 4px; }
+      .word { font-weight: bold; }
+      .pic-btn {
+       background: white; border: 2px solid #ccc; border-radius: 12px;
+        margin: 8px; padding: 8px; cursor: pointer;
+     }
+      .pic-btn:hover { border-color: #333; }
+      .instructions { max-width: 640px; text-align: left; font-size: 18px; line-height: 1.5; }
+      .setup { max-width: 420px; margin: 60px auto; font-family: sans-serif; font-size: 18px; }
+      .setup label { display: block; margin: 16px 0; }
+      .setup select { font-size: 16px; padding: 6px; margin-top: 4px; width: 100%; }
+    </style>
+  </head>
+<body>
+  <script src="elephants_experiment.js"></script>
+
+</body>
+</html>
